@@ -1,118 +1,93 @@
+ <div align="center">
 
-<!-- CYBERPUNK PROFILE README -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:003B2F&height=200&section=header&text=NIBIR&fontSize=85&fontColor=00FFAA&fontAlignY=50&animation=fadeIn" />
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:581c87,100:00e5ff&height=230&section=header&text=NIBIR&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER&descSize=20&descAlignY=58&descColor=00e5ff" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Hey+There!+I'm+Nibir+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Building+Modern+Web+Experiences+%E2%9A%A1;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2500&pause=800&color=00FFAA&center=true&vCenter=true&width=650&lines=FULL+STACK+DEVELOPER;BUILDING+THE+FUTURE+WITH+CODE;CREATIVE+MIND.+CLEAN+CODE.;WELCOME+TO+MY+DIGITAL+WORLD." />
 
 <br/>
 
-<a href="https://github.com/nibir">
-<img src="https://img.shields.io/badge/GitHub-Follow-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=nibir&style=for-the-badge&color=00e5ff&label=PROFILE+VIEWS"/>
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FFAA)](https://github.com/nibir)
+![Developer](https://img.shields.io/badge/Developer-Full%20Stack-003B2F?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Building-00FFAA?style=for-the-badge&labelColor=000000)
 
 </div>
 
 ---
 
-## ⚡ WHO AM I?
+### `01` / ABOUT ME
 
-```js
-const nibir = {
-    name: "Nibir",
-    role: "Full Stack Developer",
-    location: "Bangladesh 🇧🇩",
-    languages: ["HTML", "CSS", "JavaScript"],
-    backend: ["Node.js", "Express.js"],
-    database: ["MongoDB"],
-    passion: "Building Awesome Web Applications",
-    mindset: "Always Learning. Always Building."
-};
+```yaml
+Name: Nibir
+Role: Full Stack Developer
+Country: Bangladesh 🇧🇩
 
-console.log("Welcome to my GitHub! 🚀");
+Currently:
+  - Building modern web applications
+  - Exploring backend development
+  - Learning new technologies
+
+Philosophy: "Think. Code. Build. Repeat."
 ```
 
-## 🛠️ TECH ARSENAL
+### `02` / TECH STACK
 
 <div align="center">
 
-### FRONTEND
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-### BACKEND & DATABASE
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
-
-### TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,mongodb,git,github,vscode&theme=dark" />
 
 </div>
 
----
-
-## 🚀 FEATURED PROJECTS
+### `03` / SELECTED PROJECTS
 
 <div align="center">
 
 <a href="https://github.com/nibir/hipster-ecommerce">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nibir&repo=hipster-ecommerce&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=nibir&repo=hipster-ecommerce&theme=transparent&hide_border=true&title_color=00FFAA&icon_color=00FFAA&text_color=FFFFFF" />
 </a>
 
 <a href="https://github.com/nibir/nibir-portfolio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nibir&repo=nibir-portfolio&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=nibir&repo=nibir-portfolio&theme=transparent&hide_border=true&title_color=00FFAA&icon_color=00FFAA&text_color=FFFFFF" />
 </a>
 
 </div>
 
----
-
-## 📊 GITHUB STATISTICS
+### `04` / GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nibir&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nibir&show_icons=true&hide_border=true&bg_color=050505&title_color=00FFAA&icon_color=00FFAA&text_color=FFFFFF" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nibir&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nibir&layout=compact&hide_border=true&bg_color=050505&title_color=00FFAA&text_color=FFFFFF" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=nibir&theme=tokyonight&hide_border=true"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=nibir&hide_border=true&background=050505&ring=00FFAA&fire=00FFAA&currStreakLabel=00FFAA&sideLabels=FFFFFF&dates=888888" />
 
 </div>
 
+### `05` / CURRENT MISSION
+
+- [x] HTML & CSS
+- [x] JavaScript
+- [x] Node.js
+- [ ] Advanced Backend Development
+- [ ] Mastering MongoDB
+- [ ] Building Large Scale Applications
+
 ---
-
-## 🎯 CURRENT FOCUS
-
-- 🚀 Building Full Stack Web Applications
-- 💻 Improving Backend Development
-- 🗄️ Learning Advanced MongoDB
-- ⚡ Writing Clean & Scalable Code
-- 🌐 Creating Better User Experiences
-
----
-
-## 🤝 CONNECT WITH ME
 
 <div align="center">
+
+### CONNECT WITH ME
 
 <a href="https://github.com/nibir">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOLLOW%20ME-00FFAA?style=for-the-badge&logo=github&logoColor=000000&labelColor=000000"/>
 </a>
 
 <br/><br/>
 
-### 💜 "Code. Create. Innovate. Repeat."
+**`// DREAM BIG. BUILD BIGGER.`**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:581c87,100:090014&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:003B2F,100:050505&height=100&section=footer"/>
 
 </div>
